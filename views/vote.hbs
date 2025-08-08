@@ -1,0 +1,101 @@
+{{!-- <h1>Cast Your Vote</h1>
+<form method="POST" action="/submit-vote">
+    {{#each candidates}}
+        <div>
+            <input type="radio" name="candidate" id="{{id}}" value="{{id}}">
+            <label for="{{id}}">{{name}}</label>
+        </div>
+    {{/each}}
+    <button type="submit">Submit</button>
+</form> --}}
+
+
+
+
+{{!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vote</title>
+</head>
+<body>
+  <h1>Cast Your Vote</h1>
+  <form method="POST" action="/submit-vote">
+    {{#each candidates}}
+      <div>
+        <input type="radio" name="candidate" value="{{id}}" id="{{id}}">
+        <label for="{{id}}">{{name}}</label>
+      </div>
+    {{/each}}
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html> --}}
+
+
+
+
+
+{{!-- <form id="voteForm" method="POST" action="/submit-vote">
+  <h3>"Choose your preferred candidate."</h3>
+  <select name="candidate" required>
+    {{#each candidates}}
+      <option value="{{id}}">{{name}}</option>
+    {{/each}}
+  </select>
+  <br>
+  <input type="text" name="voter" placeholder="Voter Name" required />
+  <button type="submit">Submit Vote</button>
+</form> --}}
+
+
+
+{{!-- <form id="voteForm" method="POST" action="/submit-vote">
+  <h3>Choose your preferred candidate.</h3>
+  
+  
+
+  <!-- Voter Name First -->
+  <input type="text" name="voter" placeholder="Voter Name" required />
+
+  <!-- Candidate Dropdown Second -->
+  <label for="candidate">Choose a candidate:</label>
+  <select name="candidate" id="candidate" required>
+    {{#each candidates}}
+      <option value="{{id}}">{{name}}</option>
+    {{/each}}
+  </select>
+
+  <br>
+  <button type="submit">Submit Vote</button>
+</form> --}}
+
+
+
+{{!-- 
+<form id="voteForm" method="POST" action="/submit-vote">
+  <input type="text" name="voter" placeholder="Voter Name" required />
+  <br>
+  <select name="candidate" required>
+    {{#each candidates}}
+      <option value="{{id}}">{{name}}</option>
+    {{/each}}
+  </select>
+  <br>
+  <button type="submit">Submit Vote</button>
+</form> --}}
+
+
+
+<form id="voteForm" method="POST" action="/submit-vote">
+  <input type="text" name="voter" placeholder="Voter Name" required />
+
+  <select name="candidate" required>
+    {{#each candidates}}
+      <option value="{{id}}">{{name}}</option>
+    {{/each}}
+  </select>
+
+  <button type="submit">Submit Vote</button>
+</form>
